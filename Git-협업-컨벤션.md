@@ -90,13 +90,3 @@ git push origin :브랜치이름
 git remote prune origin
 ```
 
-## PR template
-
-```jsx
-|이미지 링크|이미지 링크|
-|--|--|
-
-## 구현 설명
-
-## PR 포인트 (필수 아님)
-```
